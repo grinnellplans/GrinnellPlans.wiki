@@ -116,11 +116,11 @@ Grinnell Plans development meeting 2011/03/13
 	- greenleaf: really important to have this all fully tested. shouldn't even accept code without tests in the long term.
 - no one in the call is going to use windows for dev (conveniently, for our ruby rails)
 - prep for next week
-	- shitanshu: recommends the free rails book -- will send us the link
+	- shitanshu: recommends the [free rails tutorial book](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book) -- will send us the link
 		- anna also has the pragmatic programmers available, a book on rails
 		- shitanshu: important to look into ruby before rails
 		- greekian: rails for zombies is also good
-		- shitanshu: also a project called rubycones (better if you've used ruby a bit first)
+		- shitanshu: also a project called [ruby-koans](http://rubykoans.com/) (better if you've used ruby a bit first)
 	- should keep a lit of good resources somewhere - on github wiki
 	- greenleaf: if you want to dive in and start coding, you can also go for that
 - ** Anna will include a link to the notes on the main page inside the little blurb
