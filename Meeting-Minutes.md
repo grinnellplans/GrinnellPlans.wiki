@@ -9,7 +9,7 @@ Grinnell Plans development meeting 2011/03/13
 		- worked with PHP for two years, rails for the past couple months
 		- PST
 	- Anna Carey
-		- CS '08
+		- CS '03
 		- worked professionally in rails for three years
 		- already kickstarted a rails project for plans
 		- EST
