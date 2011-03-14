@@ -95,7 +95,7 @@ Grinnell Plans development meeting 2011/03/13
 	- most ppl like it, general consensus is that it's a good way to go
 	- github is also really awesome
 - anna: who should be commiters?
-	- greenleaf: for now, really anyone can probably be a committer
+	- greenleaf: for now, anyone can be a committer. Later we will probably move to a more structured fork -> pull request -> accepted model.
 - shitanshu: could also cooperate in the future wit the web app class at Grinnell
 - anna: do we need an admin role?
 	- Christine offers to do this role
