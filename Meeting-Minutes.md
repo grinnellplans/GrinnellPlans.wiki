@@ -4,32 +4,32 @@ Grinnell Plans development meeting 2011/03/13
 	- Shitanshu Agarwaal
 		- CS senior at Grinnell, not too much web-specific experience
 		- CST
-	Ian Young (greenleaf)
+	- Ian Young (greenleaf)
 		- CS '08
 		- worked with PHP for two years, rails for the past couple months
 		- PST
-	Anna Carey
+	- Anna Carey
 		- CS '08
 		- worked professionally in rails for three years
 		- already kickstarted a rails project for plans
 		- EST
-	Jordan Schkolnik
+	- Jordan Schkolnik
 		- CS Dec '10
 		- no professional experience, but interested in doing a project until starting full time work 
 		- CST
-	Ian Lunderskov
+	- Ian Lunderskov
 		- CS '08
 		- hasn't coded recently, but would like to help out occasionally
 		- CST
-	Tom Baldwin
+	- Tom Baldwin
 		- Physics '08
 		- mostly into scientific computing, has coded a bit of web stuff
 		- PST
-	Christine Gerpheide
+	- Christine Gerpheide
 		- Math Dec '08
 		- 2yrs PHP/web experience (mostly backend, can do FE stuff too though), very little ruby experience
 		- PST, but after tuesday +2 GMT
-	Ian Atha (greekian)
+	- Ian Atha (greekian)
 		- CS '08
 		- Will mostly be serving an admin/sysadmin role, also fixing bugs
 		- PST
