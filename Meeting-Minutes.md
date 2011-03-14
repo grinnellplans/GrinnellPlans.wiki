@@ -1,8 +1,8 @@
 Grinnell Plans development meeting 2011/03/13
 
 - Introductions
-	- Shitanshu Agarwaal
-		- CS senior at Grinnell, not too much web-specific experience
+	- Shitanshu Aggarwal
+		- CS senior at Grinnell, not too much rails/web-specific experience
 		- CST
 	- Ian Young (greenleaf)
 		- CS '08
