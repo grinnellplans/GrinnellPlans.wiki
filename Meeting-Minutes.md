@@ -55,10 +55,10 @@ Grinnell Plans development meeting 2011/03/13
 	- greenleaf: problem is that there aren't too many new stylesheets yet
 	- Christine offers to help with recreating the oldstylesheets
 	- tom would like to see how many ppl are using the old/new interfaces, along with which stylesheets they are using
-		- ** should send a request to Ian for the specific stats for stylesheets/browsers/etc
+		- ** should send a request to greekian for the specific stats for stylesheets/browsers/etc
 	- Should have 2-4 ppl interested in working in CSS to recreate the old CSS, or make new sets
 		- Good way to get less-backend ppl involved
-		- Laurelei, Tom, Mark Root-Wiley come to mind
+		- [kellylor], [baldwint], [rootwile], [erbveron] come to mind
 - Anna: HAML? Alternative markup language in ERB, utilizing whitespace and more minimal syntax than HTML
 	- possibly a barrier to people that want to break into this
 	- greenleaf: personally loves HAML
