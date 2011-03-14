@@ -1,1 +1,4 @@
-Welcome to the GrinnellPlans wiki!
+[[Task List]]
+
+
+[[Meeting Minutes]]
