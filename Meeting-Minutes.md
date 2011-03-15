@@ -30,7 +30,7 @@ Grinnell Plans development meeting 2011/03/13
 		- 2yrs PHP/web experience (mostly backend, can do FE stuff too though), very little ruby experience
 		- PST, but after tuesday +2 GMT
 	- Ian Atha (greekian)
-		- CS '08
+		- CS '09
 		- Will mostly be serving an admin/sysadmin role, also fixing bugs
 		- PST
 - Anna: Motivation to rewrite plans?
