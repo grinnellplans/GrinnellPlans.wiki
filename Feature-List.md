@@ -1,3 +1,5 @@
+*Please note, this is not a normative list. It is a listing of what currently exists on Plans. Some of these features may be dropped. However, all features should be listed here. If you notice one missing, please let us know.*
+
 ## Authentication
  * Login page
  * Log in
@@ -9,6 +11,7 @@
 
 ## Administrator Functions
 **Which of these are used?**
+
  * Add user
  * Change motd
  * Reset password
