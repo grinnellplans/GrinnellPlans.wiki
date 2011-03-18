@@ -1,0 +1,18 @@
+1. **No new features until the rewrite is finished.** Minor alterations to
+existing functionality are permissible if there's a good technical reason, but
+no new functionality will be accepted until the new project launches.
+
+1. **All code must be fully tested.** No exceptions. Features without accompanying
+tests will be rejected.
+
+1. **Don't reinvent the wheel.** High-quality 3rd-party libraries are vastly
+preferable to homegrown code. Reuse whenever possible.
+
+1. **Reviewing highly encouraged.** Look at your peers'
+work. Offer constructive criticism leveled at the code, not the person. If you
+are on the receiving end, accept criticism graciously and use it as a chance
+to improve your code.
+
+1. **New features must mesh with the Plans vision.** How does this feature
+make the community healthier, or make Plans safer/more pleasant to use? How
+does this feature tie into the core functionality of Plans?
