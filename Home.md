@@ -1,4 +1,5 @@
-[[Task List]]
+[[Feature List]]
+[[Ground Rules]]
 
 [[Meeting Minutes]]
 
