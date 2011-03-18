@@ -13,6 +13,6 @@ work. Offer constructive criticism leveled at the code, not the person. If you
 are on the receiving end, accept criticism graciously and use it as a chance
 to improve your code.
 
-1. **New features must mesh with the Plans vision.** How does this feature
-make the community healthier, or make Plans safer/more pleasant to use? How
-does this feature tie into the core functionality of Plans?
+1. **New features must mesh with the Plans vision.** Does this feature
+make the community healthier or more vibrant? Or does it make Plans safer/more pleasant to use? How
+does this feature relate to the core functionality of Plans?
