@@ -1,0 +1,80 @@
+## Authentication
+ * Login page
+ * Log in
+ * Log out
+ * Register
+ * Confirm email
+ * Reset password
+ * Log in as guest
+
+## Administrator Functions
+**Which of these are used?**
+ * Add user
+ * Change motd
+ * Reset password
+ * Delete user
+ * Email
+ * <del>Set per-account messages</del> (unused)
+ * Administer donations list
+ * Create a poll
+ * Moderate secrets
+ * View stylesheet usage stats
+ * "Switch a user's password with that of [test]."
+ * Data dump of update stats
+ * Data dump of new plan stats
+
+## Plan
+ * View Motd
+ * Edit own plan
+ * Read a plan
+ * Text search
+ * Planlove search / Quicklove
+
+## Autofinger
+ * See unread items on list
+ * Add/remove plans from individual plan pages
+ * Add/remove plans from master list
+ * Switch which list is "active"
+
+## Notes
+ * See list of threads
+ * View a thread
+ * Post a message
+ * Vote on posts
+
+## Secrets
+ * See recently posted secrets
+ * See older secrets
+ * Post a secret
+
+## Preferences
+ * Change plan "name"
+ * Change password
+ * Set which links are displayed
+ * Set size of edit plan textbox
+ * Toggle plan readable to guests
+ * Set guest password
+
+### Styles/Layouts
+ * Choose a layout
+ * Choose a stylesheet
+
+## Polls
+ * See any poll
+ * Vote for one or many options (depending on poll type)
+ * See poll results
+
+## Other
+ * List newly created plans
+ * List newly updated plans
+ * List of all users
+ * Go to a random plan
+ * "Do you read \_\_\_\_, who just updated?"
+ * List of donations (used?)
+ * FAQ
+ * Legal text
+ * GeoIP
+ * Jumble
+ * Link to broth
+ * Link to picnics calendar
+ * API / iPhone app?
