@@ -7,4 +7,6 @@
  * [http://ruby.railstutorial.org/ruby-on-rails-tutorial-book](Rails tutorial book) A fairly comprehensive walkthrough of what Rails has to offer.
  * [http://pragprog.com/titles/rails4/agile-web-development-with-rails](The Rails Book) The canonical Rails book. Sadly, not available for free.
 
-
+## Once you're up and running
+ * [Rails API](http://railsapi.com/) This version is searchable and awesome. You can [view it online](http://railsapi.com/doc/rails-v3.0.4_ruby-v1.9.2/) or download your own bundle. I recommend the version with both Ruby *and* Rails included.
+ * [Rails Guides](http://guides.rubyonrails.org/) Covers all the topics that are hard to learn from the API. My favorites are: [Testing](http://guides.rubyonrails.org/testing.html), [Layouts and Rendering](http://guides.rubyonrails.org/layouts_and_rendering.html), [Routing](http://guides.rubyonrails.org/routing.html), and [The Query Interface](http://guides.rubyonrails.org/active_record_querying.html).
