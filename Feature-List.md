@@ -28,8 +28,8 @@
  * Data dump of new plan stats
 
 ## Plan
- * View Motd
- * Edit own plan
+ * View Motd (finished)
+ * Edit own plan (#6,#7)
  * Read a plan
  * Text search
  * Planlove search / Quicklove
