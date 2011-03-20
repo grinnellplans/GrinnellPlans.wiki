@@ -1,3 +1,15 @@
+Ruby on Rails intro session by Anna 2011/03/20
+
+- Should try to forget about the database -- think in terms of objects
+- "Any way you can be lazy in rails is a good way"
+- Anna will provide a list of references afterwards
+- Tests are located in the spec folder
+	- Anna has a PDF for testing in rspec
+	- Some people also use cucumber, for frontend testing
+	- Ian Greenleaf should have a testing tutorial :) Or point out some good examples
+- When you pick up a task from the Feature List, put your name next to it, and any notes (ex: "Very willing to pair program with someone who isn't as familiar with Rails" or "Would appreciate any code review from others" etc)
+
+---
 Grinnell Plans development meeting 2011/03/13
 
 - Introductions
