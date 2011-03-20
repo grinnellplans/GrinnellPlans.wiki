@@ -1,13 +1,14 @@
 *Please note, this is not a normative list. It is a listing of what currently exists on Plans. Some of these features may be dropped. However, all features should be listed here. If you notice one missing, please let us know.*
 
 ## Authentication
- * Login page
- * Log in
- * Log out
- * Register
- * Confirm email
- * Reset password
- * Log in as guest
+ * <del>Login page</del>
+ * <del>Log in</del>
+ * Log out (#3)
+ * Register (#2)
+ * Confirm email (#2)
+ * Reset password (#4)
+ * Log in as guest (#5)
+   * *Which things exactly are guests allowed to do?*
 
 ## Administrator Functions
 **Which of these are used?**
