@@ -1,8 +1,8 @@
 *Please note, this is not a normative list. It is a listing of what currently exists on Plans. Some of these features may be dropped. However, all features should be listed here. If you notice one missing, please let us know.*
 
 ## Authentication
- * <del>Login page</del>
- * <del>Log in</del>
+ * Login page (finished)
+ * Log in (finished)
  * Log out (#3)
  * Register (#2)
  * Confirm email (#2)
