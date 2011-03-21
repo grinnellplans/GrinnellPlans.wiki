@@ -21,3 +21,6 @@ The main docs page is [here](http://relishapp.com/rspec). I didn't find the 2-mi
  * [Core](http://relishapp.com/rspec/rspec-core/v/2-5) for basic structure and subject stuff
  * [Expectations](http://relishapp.com/rspec/rspec-expectations/v/2-5) for "should" matchers
  * [Rails](http://relishapp.com/rspec/rspec-rails/v/2-5) for Rails-specific stuff.
+
+Also:
+ * A [decent slide deck](http://www.slideshare.net/andrea.reginato/rspec-2-best-practices) on Rspec 2 best practices.
