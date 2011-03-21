@@ -2,7 +2,7 @@
 
 ## Authentication
  * Login page (finished)
- * Log in (finished)
+ * Log in (#8)
  * Log out (#3)
  * Register (#2)
  * Confirm email (#2)
@@ -11,7 +11,7 @@
    * *Which things exactly are guests allowed to do?*
 
 ## Administrator Functions
-**Which of these are used?**
+**Which of these are used?** (#9)
 
  * Add user
  * Change motd
@@ -30,17 +30,19 @@
 ## Plan
  * View Motd (finished)
  * Edit own plan (#6,#7)
- * Read a plan
- * Text search
- * Planlove search / Quicklove
+ * Read a plan (finished)
+ * Text search (#10,#11)
+ * Planlove search / Quicklove (#12,#13)
 
 ## Autofinger
- * See unread items on list
- * Add/remove plans from individual plan pages
+ * See unread items on list (#14,#15)
+ * Add/remove plans from individual plan pages (#16)
  * Add/remove plans from master list
- * Switch which list is "active"
+ * Switch which list is "active" (#17)
 
 ## Notes
+(#18)
+
  * See list of threads
  * View a thread
  * Post a message
