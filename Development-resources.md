@@ -1,17 +1,16 @@
 ## New to Ruby? ##
 * [Programming Ruby](http://www.ruby-doc.org/docs/ProgrammingRuby/) This Pragmatic Programmer book is a good free introduction to ruby.  It is based on an older version of ruby (1.6) and will serve as a good introduction. I wouldn't expect that you'd find any differences until you got into the more complex topics.  The more [recent edition](http://pragprog.com/titles/ruby/programming-ruby) is for sale, if you wish.
  * [tryruby.org](http://tryruby.org/) Try ruby from the comfort of your browser. A nice tutorial to walk you through the basics of Ruby.
- * [http://rubykoans.com/](Ruby Koans) Useful if you've seen Ruby before but want to stretch your wings a little.
+ * [Ruby Koans](http://rubykoans.com/) Useful if you've seen Ruby before but want to stretch your wings a little.
 
 ## New to Rails? ##
 
- * [http://railsforzombies.org/](Rails for Zombies) An entertaining and effective tutorial to get you started in Rails.
- * [http://ruby.railstutorial.org/ruby-on-rails-tutorial-book](Rails tutorial book) A fairly comprehensive walkthrough of what Rails has to offer.
- * [http://pragprog.com/titles/rails4/agile-web-development-with-rails](The Rails Book) The canonical Rails book. Sadly, not available for free.  Has an introduction to ruby in the appendix. 
+ * [Rails for Zombies](http://railsforzombies.org/) An entertaining and effective tutorial to get you started in Rails.
+ * [Rails tutorial book](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book) A fairly comprehensive walk through of what Rails has to offer.
+ * [The Rails Book](http://pragprog.com/titles/rails4/agile-web-development-with-rails) The canonical Rails book. Sadly, not available for free.  Has an introduction to ruby in the appendix. 
 
 ## New to Git? ##
-*[http://git-scm.com/documentation](Git Introductions)
-*[git]
+*[Git Introductions](http://git-scm.com/documentation)
 
 ## Once you're up and running ##
  * [Api Dock](http://apidock.com/) Searchable API for Ruby, Ruby on Rails, and Rodc that allows people to add helpful comments/examples. 
