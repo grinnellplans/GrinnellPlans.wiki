@@ -11,6 +11,7 @@
 
 ## New to Git? ##
 *[http://git-scm.com/documentation](Git Introductions)
+*[git]
 
 ## Once you're up and running ##
  * [Api Dock](http://apidock.com/) Searchable API for Ruby, Ruby on Rails, and Rodc that allows people to add helpful comments/examples. 
