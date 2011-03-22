@@ -9,6 +9,9 @@
  * [http://ruby.railstutorial.org/ruby-on-rails-tutorial-book](Rails tutorial book) A fairly comprehensive walkthrough of what Rails has to offer.
  * [http://pragprog.com/titles/rails4/agile-web-development-with-rails](The Rails Book) The canonical Rails book. Sadly, not available for free.  Has an introduction to ruby in the appendix. 
 
+## New to Git? ##
+*[http://git-scm.com/documentation](Git Introductions)
+
 ## Once you're up and running ##
  * [Api Dock](http://apidock.com/) Searchable API for Ruby, Ruby on Rails, and Rodc that allows people to add helpful comments/examples. 
  * [Rails API](http://railsapi.com/) This version is searchable and awesome. You can [view it online](http://railsapi.com/doc/rails-v3.0.4_ruby-v1.9.2/) or download your own bundle. I recommend the version with both Ruby *and* Rails included.
