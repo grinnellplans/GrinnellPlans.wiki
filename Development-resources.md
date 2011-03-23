@@ -10,7 +10,7 @@
  * [The Rails Book](http://pragprog.com/titles/rails4/agile-web-development-with-rails) The canonical Rails book. Sadly, not available for free.  Has an introduction to ruby in the appendix. 
 
 ## New to Git? ##
-*[Git Introductions](http://git-scm.com/documentation)
+ * [Git Introductions](http://git-scm.com/documentation)
 
 ## Once you're up and running ##
  * [Api Dock](http://apidock.com/) Searchable API for Ruby, Ruby on Rails, and Rodc that allows people to add helpful comments/examples. 
@@ -26,5 +26,5 @@ The main docs page is [here](http://relishapp.com/rspec). I didn't find the 2-mi
  * [Expectations](http://relishapp.com/rspec/rspec-expectations/v/2-5) for "should" matchers
  * [Rails](http://relishapp.com/rspec/rspec-rails/v/2-5) for Rails-specific stuff.
 
-Also:
+#### Also ####
  * A [decent slide deck](http://www.slideshare.net/andrea.reginato/rspec-2-best-practices) on Rspec 2 best practices.
