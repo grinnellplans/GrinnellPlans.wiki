@@ -10,7 +10,10 @@
  * [The Rails Book](http://pragprog.com/titles/rails4/agile-web-development-with-rails) The canonical Rails book. Sadly, not available for free.  Has an introduction to ruby in the appendix. 
 
 ## New to Git? ##
- * [Git Introductions](http://git-scm.com/documentation)
+ * [Github learning course](http://learn.github.com/p/intro.html) Screencasts + text.
+ * [Git Introductions](http://git-scm.com/documentation) A list of many different references, compiled by the makers of Git.
+ * [gitref.org](http://gitref.org/) Approaches the subject from a slightly different angle. Maybe you'll like it, maybe you won't.
+ * [Pro Git](http://progit.org/book/) Free online book. Very thorough, yet surprisingly readable.
 
 ## Once you're up and running ##
  * [Api Dock](http://apidock.com/) Searchable API for Ruby, Ruby on Rails, and Rodc that allows people to add helpful comments/examples. 
