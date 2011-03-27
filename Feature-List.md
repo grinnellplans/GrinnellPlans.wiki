@@ -49,26 +49,27 @@
  * Vote on posts
 
 ## Secrets
- * See recently posted secrets
- * See older secrets
- * Post a secret
+ * See recently posted secrets (#20)
+ * See older secrets (#21)
+ * Post a secret (#19)
 
 ## Preferences
- * Change plan "name"
- * Change password
- * Set which links are displayed
- * Set size of edit plan textbox
- * Toggle plan readable to guests
- * Set guest password
+(#23)
+ * Change plan "name" (#22)
+ * Change password (#24)
+ * Set which links are displayed (#25)
+ * Set size of edit plan textbox (#26)
+ * Toggle plan readable to guests (#27)
+ * Set guest password (#29)
 
 ### Styles/Layouts
- * Choose a layout
- * Choose a stylesheet
+ * Choose a layout (#30)
+ * Choose a stylesheet (#31)
 
 ## Polls
- * See any poll
- * Vote for one or many options (depending on poll type)
- * See poll results
+ * See any poll (#32)
+ * Vote for one or many options (depending on poll type) (#33)
+ * See poll results (#32)
 
 ## Other
  * List newly created plans
