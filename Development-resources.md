@@ -15,6 +15,10 @@
  * [gitref.org](http://gitref.org/) Approaches the subject from a slightly different angle. Maybe you'll like it, maybe you won't.
  * [Pro Git](http://progit.org/book/) Free online book. Very thorough, yet surprisingly readable.
 
+## Need help, or just a little encouragement? ##
+
+Check out [the mentor list on [plansdev]](http://www.grinnellplans.com/read.php?searchname=plansdev) and make contact with someone directly.
+
 ## Once you're up and running ##
  * [Api Dock](http://apidock.com/) Searchable API for Ruby, Ruby on Rails, and Rodc that allows people to add helpful comments/examples. 
  * [Rails API](http://railsapi.com/) This version is searchable and awesome. You can [view it online](http://railsapi.com/doc/rails-v3.0.4_ruby-v1.9.2/) or download your own bundle. I recommend the version with both Ruby *and* Rails included.
