@@ -2,6 +2,8 @@ RoR Testing with Ian - 2011/05/01
 
 https://github.com/satherdy/notes/blob/master/plans/rails
 
+---
+
 Ruby on Rails intro session by Anna 2011/03/20
 
 - Should try to forget about the database -- think in terms of objects
@@ -14,6 +16,7 @@ Ruby on Rails intro session by Anna 2011/03/20
 - When you pick up a task from the Feature List, put your name next to it, and any notes (ex: "Very willing to pair program with someone who isn't as familiar with Rails" or "Would appreciate any code review from others" etc)
 
 ---
+
 Grinnell Plans development meeting 2011/03/13
 
 - Introductions
