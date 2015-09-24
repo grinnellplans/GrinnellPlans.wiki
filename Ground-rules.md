@@ -2,8 +2,7 @@
 existing functionality are permissible if there's a good technical reason, but
 no new functionality will be accepted until the new project launches.
 
-1. **All code must be fully tested.** No exceptions. Features without accompanying
-tests will be rejected.
+1. **All code should come with tests.** If you aren't sure how to test or are having trouble, ask a mentor for help.
 
 1. **Don't reinvent the wheel.** High-quality 3rd-party libraries are vastly
 preferable to homegrown code. Reuse whenever possible.
