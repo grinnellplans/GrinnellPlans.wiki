@@ -10,6 +10,7 @@
  * [The Rails Book](http://pragprog.com/titles/rails4/agile-web-development-with-rails) The canonical Rails book. Sadly, not available for free.  Has an introduction to ruby in the appendix. 
 
 ## New to Git? ##
+ * The [Git branching guide](Git-branching-model-for-new-users) walks you through our workflow for contributing to the project.
  * [Github learning course](http://learn.github.com/p/intro.html) Screencasts + text.
  * [Git Introductions](http://git-scm.com/documentation) A list of many different references, compiled by the makers of Git.
  * [gitref.org](http://gitref.org/) Approaches the subject from a slightly different angle. Maybe you'll like it, maybe you won't.
